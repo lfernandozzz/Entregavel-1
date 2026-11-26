@@ -28,13 +28,6 @@ O Virtual DOM otimiza a performance porque mantem uma representacao virtual da e
 - Vite
 - JSX
 
-## Como executar
-
-1. Instale o Node.js.
-2. Execute npm install.
-3. Execute npm run dev.
-4. Abra o endereco apresentado no terminal.
-
 ## Autor
 
-Projeto desenvolvido como atividade academica.
+Projeto desenvolvido para atividade academica.
